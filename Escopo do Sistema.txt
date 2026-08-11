@@ -1,0 +1,89 @@
+O QUE É: a ideia do sistema é praticar e aprender novas tecnologias por meio de algo mais complexo. 
+O sistema se baseia em uma empresa de impressoras, sendo usado para todas as areas necessarias para a mesma.
+O intuito é atender todos os setores para que aja comunicação entre os dados de diferentes setores.
+
+O QUE ABRANGE: A premisa inicial é atender 5 setores diferentes em uma mesma empressa, sendo eles o Administrativo, 
+a Assistencia Tecnica, o RH, o Estoque e o Financeiro. Cada um com suuas proprias funcionalidades.
+Ainda contara com o acesso administrativo, que tera total acesso ao sistema e setores assim como o cadastro de novos usuarios.
+
+COMO: hoje o proceso passa somente pelo sistema tendo somente o estoque e o administrativo cuidadno de tudo. 
+A parte dos chamados é realizada manualmente ou por contato pelo whatsapp, alem de não ter registros das amnutenções realizadas ou clientes atendidos.
+O setor do Rh é feito em um caderno manualmente, juntamente com o ponto e ferias, não tendo uma grande organização. O financeiro abrange ainda as mesmas funcionalidades
+que quero implantar, juntamente com o estoque e o administrativo, mantendo as funcionalidades.
+
+FLUXO: O usuario principal sendo o admin do sistema tera acesso a todas as areas, ja cada usuario normal cadastrado tera um login que 
+usara para entrar no seu painel prinicpal, selecionando o setor e colocando as informaçoes coretas de login. 
+Ao validar os dados sera direcionado ao painel principal onde usara de funcionalidades especificas para realizar suas atividades.
+
+SETOR ADMINISTRATIVO: O ADM contara com um painel inicial contando com um dashboard, exibindo funçoes principais, contara com um menu lateral onde sera exibido
+todas as funcionalidades e areas utilizadas pelo setor. Entre as funcionalidades estarão as abas: Clientes, Fornecedores, Equipamentos, Contratos, Relatorios. 
+Cada qual com suas subfuncionalidades.
+
+SETOR ASSISTENCIA TÉCNICA: Tera o mesmo layout do painel Administrativo, com o menu lateral contendo funcionalidades como: Abrir chamado, chamados abertos, 
+meus chamados, chamados em andamento, chamados agaurdando peças, chamados concluidos e histórico de chamados.
+
+SETOR RH: Contara com o dashboard e com funcionalidades como: Funcionarios, controle de ponto, ferias, documentos, afastamentos, relatorios.
+
+SETOR ESTOQUE: Alem do dashboard contara com entrada de produtos, saida de produtos, estoque atual, estoque baixo, movimentações e relatorios.
+
+SETOR FINANCEIRO: Contara com o dashboard, contas a pagar, contas a receber, caixa, boletos, notas fiscais e relatorios.
+
+REGRAS DE NEGOCIO:
+-Somente o admin pode cadastrar usuarios;
+-O usuario comum só podera acessar seu setor;
+-O usuario comum não tera aceso e não podera modificar dados de outro setor;
+-Não podera ter estoque negativo;
+-Saidas de produtos do estoque devem ser associadas a um cliente ou funcionario;
+-chamados encerrados não podem ser modificados, exeto com permissão;
+-chamados devem estar associados a equipamentos e a clientes;
+-chamados devem ser registrados com metodo de solução e especificação do problema.
+
+PROCESSOS:
+
+Autenticação: 
+-preencher os dados de login;
+-validar dados;
+-validar setor;
+-autenticar;
+-se sutenticado exibir painel principal;
+-se não acusar "informações erradas";
+
+Admin:
+-cria  usuario;
+-preenche os dados;
+-define setor;
+-define valor;
+-cadastra e valida o usuario;
+
+RH:
+-adiciona funcionario;
+-preenche os dados;
+-valida exames;
+-cadastra;
+-verifica ponto;
+-paga salario;
+-ferias;
+
+Chamado:
+-abre chamado;
+-diagnostica problema;
+-se precisa de pecas: solicita ao estoque;
+-recebe peças;
+-realiza a manutenção;
+-realiza o registro do chamado;
+-finaliza o chamado;
+
+Estoque:
+-recebe mercadoria;
+-registra entrada;
+-atualiza estoque;
+
+Financeiro:
+-recebe nota;
+-registra compra;
+-efetua o pagamento;
+-da baixa na nota;
+-atualiza o caixa;
+
+
+

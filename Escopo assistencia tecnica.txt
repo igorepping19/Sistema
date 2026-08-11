@@ -1,0 +1,110 @@
+O QUE É: O sistema é um projeto pratico com o objetivo de aplicar e aprimorar conhecimentos. 
+onde procuro criar um sistema proprio um sistema próprio para gerenciamento de uma empresa que atua no ramo de venda e aluguel de impressoras.
+
+POR QUE: Ele sera desenvolvido inicialmente com o intuito de praticar e aprimorar habilidades, conceitos e tecnologias relacionados ao desenvolvimento de software. 
+Futuramente podera resolver problemas relacionados à comunicação entre os setores e à distribuição e centralização dos dados da empresa.
+
+QUEM: O sistema será utilizado pelos funcionários da empresa, sendo que cada usuário terá acesso às funcionalidades do seu setor. 
+Inicialmente, serão considerados os funcionários do setor de Assistência Técnica.
+
+ONDE: Sera usado inicialmente no setor de assistencia tecnica da empressa onde será realizado o desenvolvimento, teste e avaliação de suas funcionalidades.
+
+COMO: Inicialmente ele funcionara com o usuario realizando o login, onde sera verificado as credenciais,e autenticado com dados cadastrados. 
+Feito a autenticação o usuario sera direcionado para a tela principal do setor onde tera funcionalidades disponíveis de acordo com suas permissões. 
+Entre as funcionalidades previstas estão:
+-Dashboard;
+-Abertura de chamados;
+-Chamados abertos;
+-Meus chamados;
+-Chamados em andamento;
+-Chamados aguardando peças;
+-Chamados concluídos;
+-Histórico de chamados.
+
+O QUE ABRANGE: Serão atendidos somente um setor inicialmente, tendo em vista escalar para 5 setores ao todo futuramente. 
+O sistema tera aproximadamente 8 usuarios iniciais do setor da assistencia. A ideia é manter os registros permanentemente para consultas futuras.
+Sera usado uma hospedagem online e permitido varios acessos simultaneos ao servidor.
+
+
+REQUISITOS:
+-deve realizar a autenticação de maneira correta;
+-deve redirecionar o usuario para o setor correspondente corretamente;
+-cadastrar clientes com todos os dados preenchidos;
+-abrir chamados;
+-guardar coretamente os dados salvos;
+-permitir cadastro de equipamentos;
+-permitir acessos simultaneos;
+-armazenar dados corretamente para consultas futuras;
+
+ATORES:
+
+Administrador:
+Usuario com nivel total de acesso, tendo autorização para todas as funcionalidades do sistema, ainda tendo acesso ao cadastro de novos usuarios.
+-gerenciamento de usuarios;
+-gerenciamento de clientes;
+-gerenciamento de equipamentos;
+-gerenciamento dos chamados;
+-acesso às informações gerais do sistema;
+-configurações que os técnicos não podem alterar;
+
+Técnico:
+Usuario com nivel de acesso comum, podendo somente entrar na seção de assistencia tecnica. Tendo responsabilidades de:
+-abrir chamados;
+-encerar chamados;
+-realizar atendimentos;
+-consultar chamados;
+-assumir um atendimento;
+-realizar diagnóstico;
+-atualizar informações do atendimento;
+-registrar a manutenção;
+-alterar o chamado;
+-concluir o atendimento;
+
+CASO DE USO:
+
+Administrador:
+-login/autenticação;
+-visualização do dashboard;
+-cadastrar usuarios;    depois do admin fazer o cadastro, os dados permaneçeram no banco, para serem comparados quando o usuario tentar fazer login.
+-alterar usuarios;      função que sera utilizada pelo admin para alterar algum usario incorreto inserido no cadastro.
+-alterar informações;   função que sera utilizada pelo admin para alterar algum dado incorreto inserido no cadastro.
+
+Técnico:
+-login/autenticação;
+-visualização do dashboard;
+-abrir chamado;           dentro da equipe de tecnicos devera ter um que fara a triagem e o primeiro atendimento aos clientes, que ficara responsavel por abrir os chamados necessarios.
+-consultar chamado;       os tecnicos responsaveis por realizarem todos os atendimentos terão acesso, para consultar defeitos parecidos e fazer comparações.
+-assumir chamado;         qualquer tecnico pode assumir o chamado, porem quando o primeiro tecnico tiver assumido o estatus vai mudar e não podera ser assumido por outro.
+-alterar chamado;         os tecnicos poderão fazer somente com autorização do admin.
+-registrar diagnóstico;   apos a avaliação, os tecnicos deverão registrar o diagnostico e realizar o pedidode peças se necessario.
+-registrar manutenção;    apos o reparo, o tecnico preenche o chamado com a explicação do concerto e da solução para consulta futura.
+-encerrar chamado;        apos o procedimento concluido o tecnico encera o chamado, ao qual ficara registrado no banco.
+
+DESCRIÇÃO DOS CASOS DE USO: 
+
+-abrir chamado:
+documentar a necessidade do cliente para outro tecnico.
+ter a necessidadde de atendimento no equipamento.
+o cliente entra em contato, descreve seu problema, o tecnico coleta inform~ções estras, entra na função dentro do sistema, preenche os campos com as informações necessarias e abre o chamado.
+se o tecnico não preencher devidamente todos os campos o chamado não sera cadastrado.
+apos cadastrado o chamado fica com status de aberto ate outro tecnico assumir o chamado fazendo com que o status mude.
+
+-consultar chamado:
+os tecnicos podem verificar os chamados em aberto.
+só sera possivel verificar se os chamados estiverem cadastrados corretamnet.
+o tecnico vai na funcionalidade, abre as listas de chamados, indentifica o que procura e celeciona ou para assumir ou para ver detalhes.
+o tecnico não conseguira acessar se digitar as informaçoes de filtro errados ou se o chamado não estiver cadastrado.
+dependendo da situação o chamado mude de status ou continua da mesma forma.
+
+-assumir chamado:
+o tecnico assume o chamado com o intuito de resolver o problema diagnosticado.
+o chamado deve ter o status aberto e estar cadastrado.
+o tecico entra na funcionalidade de colsultar seleciona a opção assumir e fica encarregado de dar proseguimento nas etapas e no concerto.
+não sera possivel assumir o chamado se outro pessoa ja tiver assumido ele.
+depois de assumido o status do chamado ira mudar  não sera possivel ser assumido por outro.
+
+-alterar chamado:
+alterar dados incorretos no chamado.
+necessario solicitar autorização do admin.
+feito o pedido da alteração, se autorização consedida o tecnico assesa o chamado e altera os dados necessarios, mantendo as informações necessarias e cadastra novamente o chamado com as alterações.
+depois de alterado o chamado volta a ter o status de aberto para ser assumido.
