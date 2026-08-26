@@ -75,7 +75,7 @@ Técnico:
 -abrir chamado;           dentro da equipe de tecnicos devera ter um que fara a triagem e o primeiro atendimento aos clientes, que ficara responsavel por abrir os chamados necessarios.
 -consultar chamado;       os tecnicos responsaveis por realizarem todos os atendimentos terão acesso, para consultar defeitos parecidos e fazer comparações.
 -assumir chamado;         qualquer tecnico pode assumir o chamado, porem quando o primeiro tecnico tiver assumido o estatus vai mudar e não podera ser assumido por outro.
--alterar chamado;         os tecnicos poderão fazer somente com autorização do admin.
+-alterar chamado;         os tecnicos poderão fazer somente antes do chamado ser assumido.
 -registrar diagnóstico;   apos a avaliação, os tecnicos deverão registrar o diagnostico e realizar o pedidode peças se necessario.
 -registrar manutenção;    apos o reparo, o tecnico preenche o chamado com a explicação do concerto e da solução para consulta futura.
 -encerrar chamado;        apos o procedimento concluido o tecnico encera o chamado, ao qual ficara registrado no banco.
@@ -94,7 +94,6 @@ os tecnicos podem verificar os chamados em aberto.
 só sera possivel verificar se os chamados estiverem cadastrados corretamnet.
 o tecnico vai na funcionalidade, abre as listas de chamados, indentifica o que procura e celeciona ou para assumir ou para ver detalhes.
 o tecnico não conseguira acessar se digitar as informaçoes de filtro errados ou se o chamado não estiver cadastrado.
-dependendo da situação o chamado mude de status ou continua da mesma forma.
 
 -assumir chamado:
 o tecnico assume o chamado com o intuito de resolver o problema diagnosticado.
@@ -105,6 +104,45 @@ depois de assumido o status do chamado ira mudar  não sera possivel ser assumid
 
 -alterar chamado:
 alterar dados incorretos no chamado.
-necessario solicitar autorização do admin.
-feito o pedido da alteração, se autorização consedida o tecnico assesa o chamado e altera os dados necessarios, mantendo as informações necessarias e cadastra novamente o chamado com as alterações.
+o chamado não deve ter sido assumido ainda.
+o tecnico verifica se o chamado ainda esta sem ser assumido, se sim modifica os dados necessarios mantendo os outros e salva o chamado novamente.
+não podera ser modificado o chamado que ja foi assumido pelo tecnico.
 depois de alterado o chamado volta a ter o status de aberto para ser assumido.
+
+-registrar diagnostico:
+fazer o registro do defeito encontrado e da possivel solução do mesmo.
+o tecnico devera analisar a maquina e testala antes de faser o diagnostico.
+o tecnico assume o chamado, pega o equipamento, realiza os devidos testes e analises no equipamento e realiza o diagnostico do mesmo, depois registra as informações coletadas e se necessario solicita peças ao estoque.
+depois de realizar o diagnostico e obter as peças se necessario ele avança para a manutenção.
+
+-registrar manutenção:
+registrar o que foi realizado na manutenção do equipamento.
+apos ter feito o diagnostico do equipamento e receber as devidas peças, e necessario realizar o concerto do mesmo.
+o tecnico realiza o concerto do equipamento, realiza testes e averigua se o equipamento esta em condiçoes, se estiver registrao a manutenção que realizou e passa para a proxima etapa.
+se o equipamento não funcionar adequadamente, devera ser realizado um novo registro de diagnostico.
+apos terminado o concerto, e registrado a manutenção o chamado é encerado.
+
+-encerar chamado:
+concluir todo o processo do chamado indicando que foi realizado a manutenção ao equipamento.
+todas as outras etapas devem ter sido concluidas.
+o tecnico depois da manutenção encerra o chamado no painel referente.
+o chamado não podera ser encerrado sem as outras etapas estarem concluidas.
+o chamado se encera e o equipamento irá para seu devido lugar.
+
+FLUXO DOS ESTADOS DE UM CHAMADO:
+
+-Aberto;
+-Em Andamento;
+-Aguardando Peças(se preciso);
+-Em Andamento;
+-Finalizado.
+
+REGRAS DE NEGÓCIO:
+
+-Um chamado só pode ser assumido se estiver Aberto.
+-Um chamado assumido não pode ser assumido por outro técnico.
+-Um chamado só pode ser alterado antes de ser assumido.
+-Um chamado não pode ser encerrado antes da manutenção.
+-Um chamado que necessita de peça passa para Aguardando peças.
+-Após receber as peças, volta para Em andamento.
+-Chamados encerrados permanecem registrados para consulta futura.

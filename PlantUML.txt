@@ -1,0 +1,42 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+
+actor "Administrador" as Admin
+actor "Técnico" as Tec
+
+rectangle "Sistema de Gerenciamento — Assistência Técnica" {
+  usecase "Login / autenticação" as UC_Login
+  usecase "Visualizar dashboard" as UC_Dash
+
+  usecase "Cadastrar usuários" as UC_CadUsu
+  usecase "Alterar usuários" as UC_AltUsu
+  usecase "Alterar informações" as UC_AltInfo
+
+  usecase "Abrir chamado" as UC_Abrir
+  usecase "Consultar chamado" as UC_Consultar
+  usecase "Assumir chamado" as UC_Assumir
+  usecase "Alterar chamado" as UC_Alterar
+  usecase "Registrar diagnóstico" as UC_Diag
+  usecase "Registrar manutenção" as UC_Manut
+  usecase "Encerrar chamado" as UC_Encerrar
+}
+
+Admin --> UC_Login
+Admin --> UC_Dash
+Admin --> UC_CadUsu
+Admin --> UC_AltUsu
+Admin --> UC_AltInfo
+
+Tec --> UC_Login
+Tec --> UC_Dash
+Tec --> UC_Abrir
+Tec --> UC_Consultar
+Tec --> UC_Assumir
+Tec --> UC_Alterar
+Tec --> UC_Diag
+Tec --> UC_Manut
+Tec --> UC_Encerrar
+
+@enduml
