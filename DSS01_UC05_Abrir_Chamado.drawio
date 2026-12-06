@@ -1,0 +1,118 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="DSS01_UC05_Abrir_Chamado" name="DSS 01 - UC05 Abrir chamado técnico">
+    <mxGraphModel dx="1414" dy="923" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="DSS 01 - UC05 Abrir chamado técnico" vertex="1">
+          <mxGeometry height="35" width="1120" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;" value="Atendente" vertex="1">
+          <mxGeometry height="90" width="60" x="180" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" value="«system»\nSistema de Gerenciamento de Assistência Técnica de Impressoras" vertex="1">
+          <mxGeometry height="65" width="310" x="660" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="a_top" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bottom" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="817" as="geometry" />
+        </mxCell>
+        <mxCell id="s_top" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="s_bottom" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="817" as="geometry" />
+        </mxCell>
+        <mxCell id="life_actor" edge="1" parent="1" source="a_top" style="edgeStyle=none;html=1;dashed=1;dashPattern=6 6;strokeColor=#777777;endArrow=none;startArrow=none;" target="a_bottom" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="life_sys" edge="1" parent="1" source="s_top" style="edgeStyle=none;html=1;dashed=1;dashPattern=6 6;strokeColor=#777777;endArrow=none;startArrow=none;" target="s_bottom" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="p1t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" source="p1s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#1f4e79;" target="p1t" value="solicitarAberturaChamado()">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="p2t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" source="p2s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#548235;" target="p2t" value="formularioAbertura">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="p3t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" source="p3s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#1f4e79;" target="p3t" value="informarCliente(dadosCliente)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="p4t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" source="p4s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#548235;" target="p4t" value="listarImpressorasDoCliente(impressoras)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="p5t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" source="p5s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#1f4e79;" target="p5t" value="selecionarImpressora(idImpressora)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p6t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" source="p6s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#1f4e79;" target="p6t" value="informarDescricaoProblema(descricao)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="p7t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" source="p7s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#1f4e79;" target="p7t" value="confirmarAbertura()">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="p8t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" source="p8s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#548235;" target="p8t" value="validarDados() e registrarChamado()">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p9s" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="815" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="p9t" parent="1" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="208" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" source="p9s" style="edgeStyle=none;html=1;rounded=0;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#548235;" target="p9t" value="confirmacaoAbertura(idChamado, status=Aberto)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
